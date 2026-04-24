@@ -1,0 +1,218 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Our Story",
+    "wines": "Wines",
+    "visit": "Visit",
+    "testimonials": "Reviews",
+    "contact": "Contact",
+    "blog": "Journal",
+    "orderNow": "Order Now"
+  },
+  "hero": {
+    "badge": "Kakheti · Georgia · Est. 2008",
+    "title": "Where the Earth",
+    "titleHighlight": "Remembers",
+    "subtitle": "GeorgianSun crafts single-estate wines from ancient qvevri — clay vessels buried in the volcanic soils of Kakheti, just as our ancestors did 8,000 years ago.",
+    "orderBtn": "Explore Our Wines",
+    "discoverBtn": "Our Story",
+    "trustBadges": ["8,000 Years of Tradition", "Certified Organic", "42 Awards", "Estate Grown"],
+    "scrollLabel": "Discover"
+  },
+  "stats": {
+    "tradition": "Years of Georgian Wine",
+    "awards": "International Awards",
+    "varieties": "Grape Varieties",
+    "organic": "Organic Certified"
+  },
+  "about": {
+    "eyebrow": "Our Story",
+    "title": "Born from the oldest wine culture on ",
+    "titleHighlight": "Earth",
+    "description": "In the Alazani Valley of Kakheti, our family has tended the same vines for four generations. We farm organically, ferment in buried clay qvevri, and bottle without intervention.",
+    "highlights": [
+      "Founded in 2008 on a 14-hectare estate in Telavi District, Kakheti",
+      "All wines fermented in ancient qvevri — UNESCO-protected Georgian tradition",
+      "Certified organic since 2015 with zero synthetic inputs on the estate",
+      "Six grape varieties, all heritage cultivars native to the Caucasus"
+    ],
+    "viewWines": "Explore Wines",
+    "getInTouch": "Visit the Estate",
+    "quote": "Wine made honestly requires nothing added and nothing taken away — only patience, stone, and the right kind of silence.",
+    "founder": "Giorgi Kvaratskhelia",
+    "founderTitle": "Founder & Head Winemaker",
+    "satisfactionLabel": "Award Score",
+    "ratingLabel": "Avg. Rating"
+  },
+  "wines": {
+    "eyebrow": "Our Wines",
+    "title": "Six Varieties, One ",
+    "titleHighlight": "Philosophy",
+    "description": "Each bottle is the expression of a single vintage, a single terroir, and an unbroken tradition. No shortcuts. No additives.",
+    "new": "New Vintage",
+    "metaLabels": {
+      "duration": "Ageing",
+      "sessions": "Style",
+      "groupSize": "Format"
+    },
+    "whatYouTaste": "Tasting notes",
+    "orderBtn": "Order This Wine",
+    "pairingNote": "Not sure which wine suits the occasion?",
+    "pairingLink": "Ask our sommelier →"
+  },
+  "benefits": {
+    "eyebrow": "Why GeorgianSun",
+    "title": "A wine with nothing to ",
+    "titleHighlight": "hide",
+    "description": "Every decision in our cellar — from harvest date to bottling — is guided by one principle: let the land speak.",
+    "ctaTitle": "Ready to taste the difference?",
+    "ctaDesc": "Order directly from the estate with free shipping on 6+ bottles.",
+    "ctaBtn": "Order Now — Free Shipping",
+    "items": [
+      {
+        "title": "Ancient Qvevri Method",
+        "description": "We ferment in 2,000-litre beeswax-lined clay qvevri buried three metres underground — the same method used for 8,000 years."
+      },
+      {
+        "title": "Certified Organic",
+        "description": "Our 14 hectares are certified organic. No herbicides, pesticides, or synthetic inputs — ever. Just compost and careful hands."
+      },
+      {
+        "title": "Heritage Varieties",
+        "description": "We grow only indigenous Caucasian grapes: Saperavi, Rkatsiteli, Mtsvane, Kisi, Chinuri, and Krakhuna. Zero international varieties."
+      },
+      {
+        "title": "Zero Intervention",
+        "description": "Wild yeast fermentation, no fining, no filtration, minimal or no sulphites. The wine you taste is exactly what the vineyard gave us."
+      },
+      {
+        "title": "Estate Grown & Bottled",
+        "description": "Every grape on every label was grown on our estate in Telavi. We control everything from bud-break to bottle."
+      },
+      {
+        "title": "42 International Awards",
+        "description": "Recognised at Decanter, Mundus Vini, and the Natural Wine Fair in London — without ever compromising our principles."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Tasting Notes",
+    "title": "What critics and guests ",
+    "titleHighlight": "say",
+    "description": "We let our wines travel. Here is what they found when they arrived.",
+    "items": [
+      {
+        "name": "Isabelle Legrand",
+        "role": "Wine Critic",
+        "location": "Decanter Magazine",
+        "text": "The 2021 Saperavi Reserve stopped me mid-sentence. Dark, brooding, and layered with volcanic minerality — this is the kind of wine that makes you put your notebook down and simply drink. Exceptional."
+      },
+      {
+        "name": "Marco Antinori",
+        "role": "Sommelier",
+        "location": "Florence, Italy",
+        "text": "I've tasted hundreds of qvevri wines. GeorgianSun's Rkatsiteli Amber is the finest I've encountered — perfectly balanced between the ancient and the alive. I serve it at my restaurant every season."
+      },
+      {
+        "name": "Sarah Holt",
+        "role": "Natural Wine Buyer",
+        "location": "London, UK",
+        "text": "The Kisi Natural is everything I look for: wild, textural, and impossibly drinkable. Not a trace of compromise. These are wines made by someone who truly believes in what they're doing."
+      },
+      {
+        "name": "Nino Beridze",
+        "role": "Georgian Food Writer",
+        "location": "Tbilisi, Georgia",
+        "text": "GeorgianSun reminds us what Georgian wine was always meant to be. The Mtsvane Blanc with lobiani was one of the finest pairings I've experienced in a decade of writing about our cuisine."
+      },
+      {
+        "name": "David Park",
+        "role": "Wine Enthusiast",
+        "location": "Seoul, South Korea",
+        "text": "I visited the estate last autumn and left with a case of every wine. The hospitality, the cellar tour, the qvevri tastings — an experience I will recommend to every wine-curious person I know."
+      }
+    ]
+  },
+  "cta": {
+    "badge": "Free Shipping · 6 Bottles+",
+    "title": "Bring Georgia to",
+    "titleHighlight": "Your Table",
+    "description": "Order directly from the estate. All wines are shipped in temperature-controlled boxes with our winemaker's tasting notes — no middlemen, no markup.",
+    "benefits": ["Free Shipping 6+", "Estate Direct", "Gift Wrapping", "Organic Certified"],
+    "orderBtn": "Shop All Wines",
+    "visitBtn": "Visit the Estate"
+  },
+  "contact": {
+    "eyebrow": "Find Us",
+    "title": "The cellar door is ",
+    "titleHighlight": "always open",
+    "description": "Visit us in Kakheti for a tasting, or reach out to order wine, arrange a private event, or simply talk about Georgian wine.",
+    "labels": {
+      "phone": "Cellar",
+      "email": "Email",
+      "address": "Estate",
+      "hours": "Hours"
+    },
+    "address": "Telavi District, Kakheti, Georgia",
+    "hours": "Mon–Sat: 10:00–18:00",
+    "mapAddress1": "Telavi District",
+    "mapAddress2": "Kakheti, Georgia",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "Your name",
+      "nameRequired": "Name is required",
+      "phone": "Phone",
+      "phonePlaceholder": "+995 5XX XXX XXX",
+      "phoneRequired": "Phone is required",
+      "phoneInvalid": "Enter a valid phone number",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com (optional)",
+      "emailInvalid": "Enter a valid email",
+      "subject": "Reason for contact",
+      "subjectDefault": "Select…",
+      "subjectRequired": "Please select a reason",
+      "message": "Message",
+      "messageOptional": "(optional)",
+      "messagePlaceholder": "Tell us about your visit, order, or question…",
+      "sendBtn": "Send Message",
+      "sending": "Sending…",
+      "successTitle": "Message Received",
+      "successDesc": "Thank you. We will reply within one working day.",
+      "successLink": "Send another message",
+      "errorTitle": "Something went wrong",
+      "errorDesc": "Please try again or contact us directly by phone.",
+      "errorRetry": "Try again",
+      "privacy": "Your information is never shared or sold."
+    },
+    "subjectOptions": [
+      "Order Enquiry",
+      "Estate Visit / Tasting",
+      "Trade / Import",
+      "Press & Media",
+      "Private Event"
+    ]
+  },
+  "footer": {
+    "brand": "GeorgianSun",
+    "brandSub": "Estate Wine",
+    "tagline": "Single-estate qvevri wines from the ancient volcanic soils of Kakheti, Georgia — made without compromise since 2008.",
+    "navigation": "Navigate",
+    "wines": "Our Wines",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "copyright": "GeorgianSun Wine. All rights reserved.",
+    "drinkResponsibly": "Drink responsibly. 18+ only."
+  },
+  "language": {
+    "en": "English",
+    "ka": "ქართული",
+    "switchTo": "Switch language"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you're looking for doesn't exist. Let's find your way back.",
+    "backHome": "Back to Home",
+    "browseWines": "Browse Wines"
+  }
+}
